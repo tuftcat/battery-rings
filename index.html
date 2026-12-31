@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Battery Rings beta</title>
+<meta name="description" content="Free beta of Battery Rings, a Mac menu bar app and widget for the batteries of your Mac, iPhone, iPad, Apple Watch and accessories.">
+<meta property="og:title" content="Battery Rings: the battery menu your Mac should have come with">
+<meta property="og:image" content="https://tuftcat.github.io/battery-rings/panel.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101114);--ink:light-dark(#0c0f1a,#f2f3f7);--soft:light-dark(#4d5468,#aab0c0);--line:light-dark(#d9dce6,#2c2f39);--blue:#1f5eff;--sun:#ffd60a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,6vw,80px);padding-inline:max(5vw,16px)}.in{max-width:1080px;margin:auto}
+h1,h2{font-weight:600;line-height:1.07;letter-spacing:-.02em;margin:0;text-wrap:balance}h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px);margin-bottom:24px}
+h3{font-size:18px;font-weight:600;margin:0 0 4px}p{margin:0;max-width:62ch}img{display:block;max-width:100%;height:auto}a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{background:var(--blue);color:#fff;padding-bottom:0}.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:start}
+.hero p{font-size:19px;margin-top:18px}.free{background:var(--sun);color:#14120a;border-radius:16px;padding:16px 20px;margin-top:28px}.free b{display:block;font-size:20px;font-weight:600}
+.shot{height:clamp(420px,62vw,600px);overflow:hidden;border-radius:20px 20px 0 0;background:#1d1d1d;max-width:340px;width:100%;justify-self:center}
+.dl{display:inline-block;margin-top:24px;background:#fff;color:#0c0f1a;font-weight:600;font-size:18px;padding:14px 24px;border-radius:12px;text-decoration:none}.dl:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.get{margin-top:14px!important;font-size:16px!important}
+@media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr)}.shot{height:430px}}
+</style>
+<header class="band hero"><div class="in"><div>
+<h1>The battery menu your Mac should have come with</h1>
+<p>Battery Rings shows your Mac, iPhone, iPad, Apple Watch and accessories in one clean menu, and in a widget on your desktop.</p>
+<div class="free"><b>Free beta until March 1, 2027</b>Everything is unlocked. The final app will be a one-time purchase, not a subscription.</div>
+<a class="dl" href="Battery-Rings-Beta.zip" download>Download for Mac</a>
+<p class="get">Version 1.1.2, 1 MB. macOS will block it the first time, so <a href="#install">read how to open it</a>.</p>
+</div><div class="shot"><img src="panel.png" width="616" height="1180" alt="Battery Rings menu with rings for a Mac at 81 percent, iPhone at 80, Apple Watch at 99 and iPad at 50, followed by the charge limit, energy mode and battery health"></div></div></header>
+
+<style>
+.what .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}.what ul{list-style:none;padding:0;margin:0;display:grid;gap:20px}.what li p{color:var(--soft)}
+.what figure{margin:0}.what img{border-radius:18px;width:100%;max-width:400px}.what figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+@media(max-width:640px){.what .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band what"><div class="in"><figure><img src="many.png" width="616" height="555" alt="Nine battery rings in rows of four"><figcaption>Sample with nine devices. Low batteries turn red.</figcaption></figure>
+<div><h2>What it does</h2><ul>
+<li><h3>Every battery in one place</h3><p>Rings for all your devices, in the menu bar and in a widget. Pick the ring color you like.</p></li>
+<li><h3>Charging on your terms</h3><p>Set a charge limit from 80% to 100%, or charge to full just once when you need it.</p></li>
+<li><h3>Your battery’s health</h3><p>Maximum capacity, cycle count, temperature and power use.</p></li>
+<li><h3>No iPhone app needed</h3><p>Your iPhone and iPad connect over Bluetooth. Your watch is read through its iPhone.</p></li>
+</ul></div></div></section>
+
+<style>.need{background:var(--ink);color:var(--bg)}.need .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px}.need strong{display:block;font-size:26px;line-height:1.2;font-weight:600;margin-bottom:6px}</style>
+<section class="band need"><div class="in"><h2>What you need</h2><div class="g">
+<p><strong>Apple silicon</strong>Any Mac with an M-series chip. Intel Macs aren’t supported.</p>
+<p><strong>macOS 14 or later</strong>For the menu, the rings and the widget.</p>
+<p><strong>macOS 26.4 or later</strong>Only for the charge limit.</p></div></div></section>
+
+<style>
+.steps ol{list-style:none;counter-reset:s;padding:0;margin:0 0 44px;border-top:1px solid var(--line)}.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);padding:16px 0;border-bottom:1px solid var(--line)}.steps li::before{content:counter(s);font-size:24px;font-weight:600;color:light-dark(var(--blue),#7fa3ff);line-height:1.15}
+.warn{background:var(--sun);color:#14120a;border-radius:16px;padding:18px 20px;margin-bottom:28px}.warn p{max-width:72ch}.steps h2:not(:first-child){margin-top:12px}
+</style>
+<main class="band steps"><div class="in">
+<h2 id="install">Install it</h2>
+<div class="warn"><h3>macOS will warn you the first time</h3><p>This early beta isn’t registered with Apple yet, so Apple hasn’t checked it. Your Mac blocks it until you allow it yourself. Only do this if you’re comfortable testing an app from an independent developer. The final app will be registered.</p></div>
+<ol>
+<li><p>Unzip the download and drag <b>Battery Rings</b> to your Applications folder.</p></li>
+<li><p>Open it. macOS says it can’t check the app. Close that message.</p></li>
+<li><p>Go to <b>System Settings › Privacy &amp; Security</b>, scroll down to Security and click <b>Open Anyway</b>. The button stays there for about an hour. If you don’t see it, open the app again. <a href="https://support.apple.com/en-us/102445">Apple’s instructions</a></p></li>
+<li><p>Look for the battery icon in your menu bar. If you see two, hide Apple’s in System Settings.</p></li>
+</ol>
+<h2>Add your iPhone or iPad</h2>
+<ol>
+<li><p>Click the battery icon, then <b>Settings…</b>, then <b>Add iPhone or iPad…</b> Allow Bluetooth if asked.</p></li>
+<li><p>Unlock your device and keep it near your Mac. When it appears, click <b>Add</b>.</p></li>
+<li><p>Confirm pairing on the device if it asks.</p></li>
+</ol>
+<h2>Add your Apple Watch</h2>
+<ol>
+<li><p>Connect your <b>iPhone</b> to your Mac with a cable. The watch never needs one.</p></li>
+<li><p>Unlock the iPhone and tap <b>Trust</b>.</p></li>
+<li><p>In Battery Rings, open <b>Settings…</b> and click <b>Add Apple Watch…</b> When your watch appears, click <b>Add</b>.</p></li>
+<li><p>Unplug the cable. From now on it works while your iPhone and Mac are on the same Wi-Fi.</p></li>
+</ol>
+<h2>Add the widget</h2>
+<p>Right-click your desktop, choose <b>Edit Widgets</b> and search for Battery Rings.</p>
+</div></main>
+
+<style>.ask{background:var(--blue);color:#fff}.ask .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:clamp(28px,5vw,72px)}.ask ul{padding-left:20px;margin:0;display:grid;gap:10px}.ask p+p{margin-top:14px}</style>
+<section class="band ask"><div class="in"><div><h2>Tell us how it went</h2><p style="margin-bottom:14px">Write to <a href="mailto:tuftcatapps@gmail.com">tuftcatapps@gmail.com</a>. Even one line helps.</p><ul>
+<li>Did your iPhone connect the first time?</li><li>Did your watch show up?</li><li>Does the charge limit work?</li><li>Would you pay $7.99 once for it?</li></ul></div>
+<div><h2>Something broken?</h2><p>Open <b>Settings…</b>, scroll to the bottom and click <b>Copy Report</b>. Paste it into an email to <a href="mailto:tuftcatapps@gmail.com">tuftcatapps@gmail.com</a>.</p><p>The report has your Mac model, macOS version, battery details and a short activity log. It has no names or serial numbers. The app never sends anything on its own.</p></div></div></section>
+
+<style>.know ul{padding-left:20px;margin:0;display:grid;gap:12px;max-width:72ch}footer{padding-top:0!important;font-size:14px;color:var(--soft)}</style>
+<section class="band know"><div class="in"><h2>Good to know</h2><ul>
+<li>So far it has been tested on one MacBook Air (M1) with macOS 27.3. Your Mac is exactly why this beta exists.</li>
+<li>AirPods appear while they’re connected to your Mac. We haven’t tested this with real AirPods yet.</li>
+<li>A device that disconnects disappears from the menu after about five minutes and comes back by itself.</li>
+<li>If your watch stops updating, check that your iPhone is on the same Wi-Fi. If that doesn’t help, restart the iPhone.</li>
+<li>The charge limit and Apple Watch use parts of macOS that Apple doesn’t document. A macOS update could stop them until we fix the app.</li>
+<li>To remove the app, quit it and drag it to the Trash. If you allowed Low Power without a password, turn that off in Settings first.</li>
+</ul></div></section>
+<footer class="band"><div class="in">Battery Rings is made by Tuftcat, an independent developer. It is not affiliated with Apple Inc.</div></footer>
+</body></html>
